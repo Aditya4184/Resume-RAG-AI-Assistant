@@ -106,6 +106,7 @@ Resume_Rag/
 
 ```bash
 git clone https://github.com/Aditya4184/Resume-RAG-AI-Assistant.git
+
 cd Resume-RAG-AI-Assistant
 ```
 
