@@ -106,10 +106,7 @@ Resume_Rag/
 
 ```bash
 git clone https://github.com/Aditya4184/Resume-RAG-AI-Assistant.git
-```
-
-```bash
-cd Resume_Rag
+cd Resume-RAG-AI-Assistant
 ```
 
 ### 2. Create a virtual environment
