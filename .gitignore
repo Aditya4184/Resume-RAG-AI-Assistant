@@ -21,3 +21,7 @@ __pycache__/
 
 # VS Code settings
 .vscode/
+
+# Additional secrets and local databases
+.streamlit/secrets.toml
+chroma_db/
